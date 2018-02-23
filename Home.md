@@ -23,18 +23,18 @@ NOTE: A Config object is always expected. Otherwise, a exception will be raised.
 
 `class Application extends Algorithm {
 
-	public double fitness(Object [] chromosome) {
-		
-	}
+		public double fitness(Object [] chromosome) {
+			
+		}
 
-	public static void main(String [] args) {
-		Config config = new Config( …. );
-		Application application = new Application();
-		application.setConfig(config);
-		application.init();
-	}
-	
-}`
+		public static void main(String [] args) {
+			Config config = new Config( …. );
+			Application application = new Application();
+			application.setConfig(config);
+			application.init();
+		}
+		
+	}`
 
 
 
