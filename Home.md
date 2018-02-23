@@ -17,12 +17,14 @@ NOTE: The fitness function is supposed to be a positive number (i.e. >= 0)
 NOTE: A Config object is always expected. Otherwise, a exception will be raised.
 
 6.	Use the init() method to start the Algorithm.
-***
+
+
 
 
 `class Application extends Algorithm {
+
 	public double fitness(Object [] chromosome) {
-		// your code
+		
 	}
 
 	public static void main(String [] args) {
@@ -31,34 +33,48 @@ NOTE: A Config object is always expected. Otherwise, a exception will be raised.
 		application.setConfig(config);
 		application.init();
 	}
- }`
+	
+}`
+
+
+
+
+
 
 * ## How to create a Config object?
 As said, the Config class tells the Algorithm all the parameters needed. Just create an object providing the constructor the expected parameters:
 
-Config(Object[] alphabet, double pCrossOver, double pMutation, int numGenerations, int numIndividuals, int chromoLength, int elitismNumber, [String file])
-1.	Object [] alphabet
+### Config(Object[] alphabet, double pCrossOver, double pMutation, int numGenerations, int numIndividuals, int chromoLength, int elitismNumber, [String file])
+1. ### Object [] alphabet
 The encoding of the algorithm. It can be any object, though typical encoding types are Integer or String.
-2. double pCrossOver
-The probability of perfoming the crossover operation
-3. double pMutation
-The probability of perming the mutation operation
-4. int numGenerations
-The numbers of generations of the algorithm
-5. int numIndividuals
-The number of individuals for each generation. It must be a multiple of 2.
-6. int chromoLength
-The length of the chromosome.
-7. int elitismNumber
-The number of Individuals to pass to next generation under the elitism means
-8. String file
-The path of the file where solutions will be stored. This is an optional parameter.
-	Config config = new Config(…)
 
--	How to see the results?
+2. ### double pCrossOver
+The probability of perfoming the crossover operation
+
+3. ### double pMutation
+The probability of perming the mutation operation
+
+4. ### int numGenerations
+The numbers of generations of the algorithm
+
+5. ### int numIndividuals
+The number of individuals for each generation. It must be a multiple of 2.
+
+6. ### int chromoLength
+The length of the chromosome.
+
+7. ### int elitismNumber
+The number of Individuals to pass to next generation under the elitism means
+
+8. ### String file
+The path of the file where solutions will be stored. This is an optional parameter.
+
+	* Config config = new Config(…)
+
+* ## How to see the results?
 Use the show() method. In the previous example:
 	application.show();
 
--	How to keep the results?
+* ## How to keep the results?
 Use the toFile() method. This will store the results of each Individual and Generation a the file provided in the Config object.
 
