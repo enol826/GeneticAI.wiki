@@ -69,5 +69,5 @@ Use the show() method. In the previous example:
 * ## How to keep the results?
 Use the _toFile()_ method. This will store the results of each Individual and Generation a the file provided in the Config object.
 
-The _examples_ directory for 'real-world' modeling problems.
+See the _examples_ directory for "real-world" problems.
 
