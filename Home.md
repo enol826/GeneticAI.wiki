@@ -21,7 +21,7 @@ NOTE: A Config object is always expected. Otherwise, a exception will be raised.
 
 
 
-`    class Application extends Algorithm {
+     `class Application extends Algorithm {
 
 		public double fitness(Object [] chromosome) {
 			
