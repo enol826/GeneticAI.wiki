@@ -18,28 +18,20 @@ NOTE: A Config object is always expected. Otherwise, a exception will be raised.
 
 6.	Use the init() method to start the Algorithm.
 
+class Application extends Algorithm {
 
-
-
-     `class Application extends Algorithm {
-
-		public double fitness(Object [] chromosome) {
-			
-		}
-
-		public static void main(String [] args) {
-			Config config = new Config( …. );
-			Application application = new Application();
-			application.setConfig(config);
-			application.init();
-		}
+	public double fitness(Object [] chromosome) {
 		
-	}`
+	}
 
-
-
-
-
+	public static void main(String [] args) {
+		Config config = new Config( …. );
+		Application application = new Application();
+		application.setConfig(config);
+		application.init();
+	}
+	
+}
 
 * ## How to create a Config object?
 As said, the Config class tells the Algorithm all the parameters needed. Just create an object providing the constructor the expected parameters:
