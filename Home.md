@@ -67,7 +67,7 @@ Use the show() method. In the previous example:
 	application.show()
 
 * ## How to keep the results?
-Use the _toFile()_ method. This will store the results of each Individual and Generation a the file provided in the Config object.
+Use the _toFile()_ method. This will store the results of each Individual and Generation at the file provided in the Config object.
 
 See the _examples_ directory for "real-world" problems.
 
