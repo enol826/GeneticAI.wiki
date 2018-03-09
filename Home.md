@@ -12,6 +12,7 @@ This source code allows you to model a problem using a genetic algorithm schema.
 4.	The Config class sets all the parameters of your algorithm (the alphabet of the chromosome, probability of crossover, number of generations…).
 
 5.	Use the _setConfig_ method in order to provide the Algorithm class with your configuration parameters.
+
 **NOTE:** A Config object is always expected. Otherwise, a exception will be raised.
 
 6.	Use the _init()_ method to start the Algorithm.
