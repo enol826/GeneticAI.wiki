@@ -23,7 +23,7 @@ class Application extends Algorithm {
 	    }
 
 	    public static void main(String [] args) {
-		    Config config = new Config( …. );
+		    Config config = new Config( … );
 		    Application application = new Application();
 		    application.setConfig(config);
 		    application.init();
